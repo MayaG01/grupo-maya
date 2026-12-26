@@ -1,0 +1,11 @@
+{
+  "name": "Grupo Maya",
+  "short_name": "Grupo Maya",
+  "description": "Calculadora de materiales y listas de carga",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "lang": "es-MX"
+}
